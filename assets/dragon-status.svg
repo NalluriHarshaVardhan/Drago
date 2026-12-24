@@ -75,7 +75,7 @@
     <text x="628" y="32"
           text-anchor="end"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Montserrat', sans-serif">
-      <tspan fill="#F5B700" font-size="14" font-weight="900" font-style="italic">71.1 XP</tspan>
+      <tspan fill="#F5B700" font-size="14" font-weight="900" font-style="italic">71.0 XP</tspan>
       <tspan fill="#768390" font-size="12" font-weight="700" font-style="italic"> (21%)</tspan>
     </text>
   </g>
@@ -119,7 +119,7 @@
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
           font-size="15"
           font-weight="900"
-          font-style="italic">1 day</text>
+          font-style="italic">0 days</text>
   </g>
 
   <!-- Column 2: EVOLUTION POWER -->
@@ -139,7 +139,7 @@
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
           font-size="15"
           font-weight="900"
-          font-style="italic">71.1</text>
+          font-style="italic">71.0</text>
   </g>
 
   <!-- Column 3: COMMITS -->
